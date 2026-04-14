@@ -5,6 +5,7 @@ import com.stu.tetst.config.WebConfig;
 import com.stu.tetst.controller.UserController;
 import com.stu.tetst.exception.GlobalExceptionHandler;
 import com.stu.tetst.interceptor.AuthInterceptor;
+import com.stu.tetst.mapper.UserMapper;
 import com.stu.tetst.security.TokenStore;
 import com.stu.tetst.service.UserService;
 import org.junit.jupiter.api.Test;
@@ -35,6 +36,9 @@ class TetstApplicationTests {
 
     @MockBean
     private UserService userService;
+
+    @MockBean
+    private UserMapper userMapper;
 
     @Test
     void registerWithoutTokenShouldPass() throws Exception {
